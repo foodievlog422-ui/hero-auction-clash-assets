@@ -1,0 +1,378 @@
+{
+ "version": 1,
+ "base_url": "https://raw.githubusercontent.com/foodievlog422-ui/hero-auction-clash-assets/main/",
+ "characters": {
+  "aizen": {
+   "format": "glb",
+   "model": "models/aizen/model.glb",
+   "bytes": 17609128,
+   "sha256": "de5fc4894433d2e65f1886bbef12c295ec79bb5ef4d57a5bb0a68d9d50aa39ee",
+   "anim": "anim/aizen.anim.glb",
+   "anim_bytes": 4658704,
+   "anim_sha256": "8aaee4bbb08729f6b3925c52474910d7b8a21c18b22eb08aef5e165fc6f4be8e"
+  },
+  "akaza": {
+   "format": "glb",
+   "model": "models/akaza/model.glb",
+   "bytes": 3653428,
+   "sha256": "e565c38bbdcf2991d91428bbba1b742d4e72dafc1960c376bbb6245c3236680f",
+   "anim": "anim/akaza.anim.glb",
+   "anim_bytes": 5677436,
+   "anim_sha256": "dd1f4ea7c589dc87676f5e63aa626a2c8f2ace5723251837eea458f5ab8f4c4d"
+  },
+  "batman": {
+   "format": "glb",
+   "model": "models/batman/model.glb",
+   "bytes": 12771548,
+   "sha256": "7ee78f95293b5e8b96a347c0894b2ad3e4a92dde364050f3146c5b79943e7359",
+   "anim": "anim/batman.anim.glb",
+   "anim_bytes": 2206344,
+   "anim_sha256": "8c3ddd2ea0ce1ce19e39a6d942c4757c9869176838ef3a9b67a1d9f44472f28e"
+  },
+  "black-panther": {
+   "format": "glb",
+   "model": "models/black-panther/model.glb",
+   "bytes": 36474232,
+   "sha256": "ed1e0a8163eecd9bab2ebb6cf00c1cd66b01784ae226a4da98e6fd23394d60f4",
+   "anim": "anim/black-panther.anim.glb",
+   "anim_bytes": 2023936,
+   "anim_sha256": "4e61d8bf3b10bee062185e64e5215de6283daecca4b0abd57dcdea563f023d7c"
+  },
+  "byakuya-kuchiki": {
+   "format": "glb",
+   "model": "models/byakuya-kuchiki/model.glb",
+   "bytes": 450724,
+   "sha256": "96b584b37ba8e0a0f0ca0ffcc119d85296d2a9ea72ea9158b6f6feb5061fdab4",
+   "anim": "anim/byakuya-kuchiki.anim.glb",
+   "anim_bytes": 592864,
+   "anim_sha256": "fd72e2c1edf8937e92fea3a379d793b73587aae1480f87657b8b598b936b77ae"
+  },
+  "captain-america": {
+   "format": "glb",
+   "model": "models/captain-america/model.glb",
+   "bytes": 1164324,
+   "sha256": "fd8b658b14096b4208655a1098b5ae24d80ed83becb880af4c0bcacd1001c2f5"
+  },
+  "cha-hae-in": {
+   "format": "glb",
+   "model": "models/cha-hae-in/model.glb",
+   "bytes": 3309104,
+   "sha256": "0d14b482e0a5add5821d7ce82effe54986da8339bdc9fa86fb0e4a8def9c81b5"
+  },
+  "cyclops": {
+   "format": "glb",
+   "model": "models/cyclops/model.glb",
+   "bytes": 391336,
+   "sha256": "2f8cfdecb80b3213fa08c76bcb4aeeabaecdf43ee5f159557151dac5719f2fdc"
+  },
+  "daki": {
+   "format": "glb",
+   "model": "models/daki/model.glb",
+   "bytes": 53190016,
+   "sha256": "0cf10a8df9576bc24afb7060a280cc2ed4be6c1189eda525f5b6fa1768a42eaa"
+  },
+  "doctor-strange": {
+   "format": "glb",
+   "model": "models/doctor-strange/model.glb",
+   "bytes": 10971352,
+   "sha256": "bf721a35857f73fcb50ba6b452e2586a926d783c479b8392e3920276aefc9be9",
+   "anim": "anim/doctor-strange.anim.glb",
+   "anim_bytes": 3773540,
+   "anim_sha256": "ded6d2269a8a598fd8c46b4b97567fe14910e618829796aae8611b1639cf611f"
+  },
+  "doma": {
+   "format": "glb",
+   "model": "models/doma/model.glb",
+   "bytes": 454344,
+   "sha256": "ca85dd417c91b1306876b472852b7fc7f73fbbda751f668f81b793c7f6ebfb16"
+  },
+  "flash": {
+   "format": "glb",
+   "model": "models/flash/model.glb",
+   "bytes": 1587080,
+   "sha256": "60176f912e2d51ca9819ad0ca4bc0938d9e3cacb30f5dfdc1243226a067b6c93",
+   "anim": "anim/flash.anim.glb",
+   "anim_bytes": 515936,
+   "anim_sha256": "21b703678bc6359e66539b8c5455c4e6a8b2431a4faec0668def50c514eb7b11"
+  },
+  "frieza": {
+   "format": "glb",
+   "model": "models/frieza/model.glb",
+   "bytes": 16829012,
+   "sha256": "b8ca9037a8bf7e1825ef21d6093087d661cc429a1609dd66175cbb8f803740e9"
+  },
+  "giyu-tomioka": {
+   "format": "glb",
+   "model": "models/giyu-tomioka/model.glb",
+   "bytes": 7539320,
+   "sha256": "137be839aa9c72c04ff06b0f5948eb257d3f0f9f6b3566a0a729884d79cb6f43"
+  },
+  "gohan": {
+   "format": "glb",
+   "model": "models/gohan/model.glb",
+   "bytes": 497668,
+   "sha256": "310e055beb9dbeb25af18cff95b3b74635eced64229cf55f42b39faf5efb0d0b"
+  },
+  "gojo-satoru": {
+   "format": "glb",
+   "model": "models/gojo-satoru/model.glb",
+   "bytes": 6801636,
+   "sha256": "f6af33bdc1628ac7b04792f18adf269b582b94a7c8419f006a0280b0e4dfe54a",
+   "anim": "anim/gojo-satoru.anim.glb",
+   "anim_bytes": 1436160,
+   "anim_sha256": "9af96fc76cc657bf09c3a503a2ff7f2ce645d47d0cd7d9382d29164b0c8b1b01"
+  },
+  "goku": {
+   "format": "glb",
+   "model": "models/goku/model.glb",
+   "bytes": 616704,
+   "sha256": "fcea94db455e3e35f769e786daac6bb8b2ca769af62a27d8950564bedc70c5ff"
+  },
+  "green-lantern": {
+   "format": "glb",
+   "model": "models/green-lantern/model.glb",
+   "bytes": 1554156,
+   "sha256": "91a41eeaf14c1d590f8a7bd4835e9f2307e326497c4004dd6fc43ae35e4eb39a"
+  },
+  "gyokko": {
+   "format": "glb",
+   "model": "models/gyokko/model.glb",
+   "bytes": 10345448,
+   "sha256": "5c2268556da9e82295ad6604359dc747cfbe37b3d8e061df35fe1644e1471885"
+  },
+  "gyomei-himejima": {
+   "format": "glb",
+   "model": "models/gyomei-himejima/model.glb",
+   "bytes": 8426876,
+   "sha256": "0cba082ba1da2c35da7c9264d1cc21de2550e866d55c835d4ea159b7c02cca8a"
+  },
+  "gyutaro": {
+   "format": "glb",
+   "model": "models/gyutaro/model.glb",
+   "bytes": 1634628,
+   "sha256": "7d1d7772d23a074b3cca256af3ec9079e62ec1b9c2cb527e73d0eb32b46e22dd"
+  },
+  "hantengu": {
+   "format": "glb",
+   "model": "models/hantengu/model.glb",
+   "bytes": 4937884,
+   "sha256": "474d8d9c12bdf7196b6e9773557c4d610377c32a52724e4be4fab3281eb9450a",
+   "anim": "anim/hantengu.anim.glb",
+   "anim_bytes": 4650220,
+   "anim_sha256": "be76be55c6f91b73ff6e99e338d485fac73668d1f2100fde951f2f1801ba38d6"
+  },
+  "hawkeye": {
+   "format": "glb",
+   "model": "models/hawkeye/model.glb",
+   "bytes": 22756336,
+   "sha256": "9abb3b1457894b4281839bb851052f444ad4babc828ca64eee326f93615b85c7",
+   "anim": "anim/hawkeye.anim.glb",
+   "anim_bytes": 4888400,
+   "anim_sha256": "f1bcb7e84e5f09086ff619a489759658a44e1d22d483087ff70fe22b1507d2e0"
+  },
+  "hulk": {
+   "format": "glb",
+   "model": "models/hulk/model.glb",
+   "bytes": 1216652,
+   "sha256": "4f1e9f0110acceec78ce28c73f615c07ddbfa78d83a567116acaea8300a72d3b"
+  },
+  "ichigo-kurosaki": {
+   "format": "glb",
+   "model": "models/ichigo-kurosaki/model.glb",
+   "bytes": 37104708,
+   "sha256": "45c5391bf9c016dc7b18769506b1b1b9465eabb90213dd6378d235191bc730ba",
+   "anim": "anim/ichigo-kurosaki.anim.glb",
+   "anim_bytes": 1269396,
+   "anim_sha256": "5145bc5a94be4a066652b3c8d442cfafcc76fd5d5450e4bb4b9de7a61ee60c13"
+  },
+  "igris": {
+   "format": "glb",
+   "model": "models/igris/model.glb",
+   "bytes": 7495220,
+   "sha256": "c1fc68abefa11a6215268f6c17b605776c5ada6d2e45ddf3216f2dda327d7e9f"
+  },
+  "iron-man": {
+   "format": "glb",
+   "model": "models/iron-man/model.glb",
+   "bytes": 127295456,
+   "sha256": "53354c8e6fb024031d2e95e69efe04fea1e22fd77d110fef49467c177b521c84"
+  },
+  "kaigaku": {
+   "format": "glb",
+   "model": "models/kaigaku/model.glb",
+   "bytes": 8439392,
+   "sha256": "aeeb066296ef649591000c1b2c2061d74f9e47e02477dd03e5bfe94d190852d8"
+  },
+  "kenpachi-zaraki": {
+   "format": "glb",
+   "model": "models/kenpachi-zaraki/model.glb",
+   "bytes": 13612944,
+   "sha256": "0d67d507c823c6f3486618a50f25840d7072ad7564a4ab62bc05335a12eaab6c",
+   "anim": "anim/kenpachi-zaraki.anim.glb",
+   "anim_bytes": 3666556,
+   "anim_sha256": "4368228ab8feb9b532a0c565ae038b94fc7f31ea93c41a72b6d5bf4ad0495f39"
+  },
+  "kokushibo": {
+   "format": "glb",
+   "model": "models/kokushibo/model.glb",
+   "bytes": 58105076,
+   "sha256": "83ac4d23b75157ab402015a1260ffe9919501e2f58f5bf932e441f3905101feb",
+   "anim": "anim/kokushibo.anim.glb",
+   "anim_bytes": 578936,
+   "anim_sha256": "f33b667a6a8ce056aca2895f07db789bf35158e673dd69fd96fbc541a1cb7145"
+  },
+  "kyojuro-rengoku": {
+   "format": "glb",
+   "model": "models/kyojuro-rengoku/model.glb",
+   "bytes": 9463448,
+   "sha256": "b254c00f9e634b1ccba2b5915a82d83b1610b48db62aa23610d87aab9af91ab1"
+  },
+  "magneto": {
+   "format": "glb",
+   "model": "models/magneto/model.glb",
+   "bytes": 97053596,
+   "sha256": "3473f72a9b2911987284afd40904ca49ee53e7f0009264b99b0397536856d0ac",
+   "anim": "anim/magneto.anim.glb",
+   "anim_bytes": 2718028,
+   "anim_sha256": "d6cd7018da7257df16860b34e0deedd7bd9ff4b7f1b0d8acf173efb68eca8e8e"
+  },
+  "megumi-fushiguro": {
+   "format": "glb",
+   "model": "models/megumi-fushiguro/model.glb",
+   "bytes": 19911672,
+   "sha256": "05f0ea7b17f8bee442bc5ac6c7f645daf74910aa3ce9f6785e1e7eb9a20bd9d2",
+   "anim": "anim/megumi-fushiguro.anim.glb",
+   "anim_bytes": 1255776,
+   "anim_sha256": "5fe2b7a4fcb8650f23745c9d3731a943fd396776ea4ab0ba0ce6acd32452cb7d"
+  },
+  "mitsuri-kanroji": {
+   "format": "glb",
+   "model": "models/mitsuri-kanroji/model.glb",
+   "bytes": 6884704,
+   "sha256": "4967c763fb83b644808682d96a6f9fb58c2defbf1ae31b01fca318ef1f6acca2"
+  },
+  "muichiro-tokito": {
+   "format": "glb",
+   "model": "models/muichiro-tokito/model.glb",
+   "bytes": 7025044,
+   "sha256": "7d7ece5159147cb367692fb02a549cd99396686fc3a830a6e1cb80e087c5a2fd"
+  },
+  "obanai-iguro": {
+   "format": "glb",
+   "model": "models/obanai-iguro/model.glb",
+   "bytes": 7366996,
+   "sha256": "44bb61911ea6747fd5c13dffb797ddb971e91321428356a01a8d3e7b8319b049"
+  },
+  "phoenix-jean-grey": {
+   "format": "glb",
+   "model": "models/phoenix-jean-grey/model.glb",
+   "bytes": 17566224,
+   "sha256": "00fb06c828bcb71458c281b20cdb7bc962619ab16988873774682df39fc135bd",
+   "anim": "anim/phoenix-jean-grey.anim.glb",
+   "anim_bytes": 4201064,
+   "anim_sha256": "2b4aa6a982e27bbf324eb44d60d686b29fdce3decd1c12b3afb087caf8129094"
+  },
+  "piccolo": {
+   "format": "glb",
+   "model": "models/piccolo/model.glb",
+   "bytes": 465732,
+   "sha256": "2b00afd6527049518a36f71cdf302dcacd73e3d2fe19126df5718e3ee39d2fae"
+  },
+  "sanemi-shinazugawa": {
+   "format": "glb",
+   "model": "models/sanemi-shinazugawa/model.glb",
+   "bytes": 7978564,
+   "sha256": "5c59332ec0141115aa0f58eeb5e314ee7e0946f594d21a72085b32ac374e887a"
+  },
+  "shinobu-kocho": {
+   "format": "glb",
+   "model": "models/shinobu-kocho/model.glb",
+   "bytes": 7873020,
+   "sha256": "896ffc4aad78f15956473e05424b5fd88384d6b872da7e4ffbad6cdf5fd05621"
+  },
+  "spider-man": {
+   "format": "glb",
+   "model": "models/spider-man/model.glb",
+   "bytes": 7856756,
+   "sha256": "c640de4476b192dfcaedd6031fb2e39507f7fbb1feb6a6ef0c62ea9870868567",
+   "anim": "anim/spider-man.anim.glb",
+   "anim_bytes": 3313640,
+   "anim_sha256": "73c4c7945c61ecbf953a123986f2c16e07188f0c49afd65d589a792cddb83f03"
+  },
+  "storm": {
+   "format": "glb",
+   "model": "models/storm/model.glb",
+   "bytes": 926192,
+   "sha256": "13c9ac2c8b6a4fe452345fb9463dfa6c12918e1a68e1cda9400799f6a57949c5"
+  },
+  "sukuna": {
+   "format": "glb",
+   "model": "models/sukuna/model.glb",
+   "bytes": 1231436,
+   "sha256": "0c8282bd59c66e1b5e825f4d325f7bb1ec894ff65020480862aed12640191a85"
+  },
+  "sung-jinwoo": {
+   "format": "glb",
+   "model": "models/sung-jinwoo/model.glb",
+   "bytes": 62104412,
+   "sha256": "981f2ea394774109dc64f230bd175efdecd05b182dc395298059741a69ea38e2"
+  },
+  "superman": {
+   "format": "glb",
+   "model": "models/superman/model.glb",
+   "bytes": 57183860,
+   "sha256": "4d4a37d0e14ab2fb65cda90c72a55acc52cfe65e77c57daf5b8f89cbe2207632"
+  },
+  "tengen-uzui": {
+   "format": "glb",
+   "model": "models/tengen-uzui/model.glb",
+   "bytes": 8446792,
+   "sha256": "a8f1dc5a9c32895462014ca53673c4f0153630ff6834a29f4a938658458339da"
+  },
+  "thanos": {
+   "format": "glb",
+   "model": "models/thanos/model.glb",
+   "bytes": 1428784,
+   "sha256": "bbb7b592178cf542a9bfc7e392ca85c9f52e33598cc0611c8a7ad1c25387c228",
+   "anim": "anim/thanos.anim.glb",
+   "anim_bytes": 1118000,
+   "anim_sha256": "199382a69a3ce75b6e060f1497439ef9046b92ac68ffa1b214222f2a90c2355d"
+  },
+  "thor": {
+   "format": "glb",
+   "model": "models/thor/model.glb",
+   "bytes": 84288996,
+   "sha256": "c467efd28de207239c0d0058775594c160cb71e67c039739644b3a43ab29dcb6",
+   "anim": "anim/thor.anim.glb",
+   "anim_bytes": 4659892,
+   "anim_sha256": "e30b60cb12f2917cf9cdcf3bfc92264bb42b10b377edca6b8f4fb5ceabc6c16a"
+  },
+  "toji-fushiguro": {
+   "format": "glb",
+   "model": "models/toji-fushiguro/model.glb",
+   "bytes": 13210744,
+   "sha256": "e4d1f28143c4f10e9995e0442551c09406b90825580d6f5fae8b63fbcffa9353",
+   "anim": "anim/toji-fushiguro.anim.glb",
+   "anim_bytes": 1256260,
+   "anim_sha256": "a26c65deee8bd6a6c77bd4328b75154dc3fa375c35eb304e5263d4839e7db06c"
+  },
+  "vegeta": {
+   "format": "glb",
+   "model": "models/vegeta/model.glb",
+   "bytes": 436864,
+   "sha256": "def55a46dcbe05e8b95c49abad7dc7cfc181d8e5bbb143e36ee6109f293f33d3"
+  },
+  "wolverine": {
+   "format": "glb",
+   "model": "models/wolverine/model.glb",
+   "bytes": 13858376,
+   "sha256": "6ca12b716e4478de9c9b7bb81ef2d3666d70588977755f4e8a8d2a08b692b253"
+  },
+  "wonder-woman": {
+   "format": "glb",
+   "model": "models/wonder-woman/model.glb",
+   "bytes": 105818652,
+   "sha256": "5c2e470bbae5a463c46e8506b8feb3e755cb406cea6c594e2a50484dee46b604"
+  }
+ }
+}
