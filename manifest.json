@@ -193,7 +193,7 @@
   },
   "iron-man": {
    "format": "glb",
-   "model": "models/iron-man/model.glb",
+   "model": "https://github.com/foodievlog422-ui/hero-auction-clash-assets/releases/download/models-v1/iron-man.glb",
    "bytes": 127295456,
    "sha256": "53354c8e6fb024031d2e95e69efe04fea1e22fd77d110fef49467c177b521c84"
   },
@@ -370,7 +370,7 @@
   },
   "wonder-woman": {
    "format": "glb",
-   "model": "models/wonder-woman/model.glb",
+   "model": "https://github.com/foodievlog422-ui/hero-auction-clash-assets/releases/download/models-v1/wonder-woman.glb",
    "bytes": 105818652,
    "sha256": "5c2e470bbae5a463c46e8506b8feb3e755cb406cea6c594e2a50484dee46b604"
   }
