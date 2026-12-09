@@ -1,0 +1,93 @@
+{
+ "slug": "igris",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/igris/model.glb",
+ "mode": "rig",
+ "warnings": [
+  "Object_2: 100.0% verts unweighted by heat -> proximity"
+ ],
+ "steps": [
+  "imported: 33969 tris, 1 meshes, 0 armatures",
+  "after clean: 33969 tris, 1 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 1.897 minz -0.000 (s=0.9490)",
+  "rest pose normalized to arms-down",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/igris/model.glb (7.5 MB, 33969 tris)"
+ ],
+ "src_tris": 33969,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "base.obj.cleaner.materialmerger.gles",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_2",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  -0.0,
+  0.0,
+  0.948
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   2048,
+   2048
+  ],
+  [
+   "Image_1",
+   2048,
+   2048
+  ],
+  [
+   "Image_2",
+   2048,
+   2048
+  ]
+ ],
+ "textures_resized": 0,
+ "norm_height": 1.897,
+ "norm_minz": -0.0,
+ "weight_methods": {
+  "Object_2": "proximity"
+ },
+ "rig": "shared-19 (arm_angle 15)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_armed",
+  "Basic2_armed",
+  "ElementNova"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 7495220,
+ "final_tris": 33969,
+ "final_actions": [
+  "Basic1_armed",
+  "Basic2_armed",
+  "BattleIntro",
+  "ElementNova",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

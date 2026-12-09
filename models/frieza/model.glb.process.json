@@ -1,0 +1,152 @@
+{
+ "slug": "frieza",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/frieza/model.glb",
+ "mode": "rig",
+ "warnings": [],
+ "steps": [
+  "imported: 117436 tris, 6 meshes, 0 armatures",
+  "after clean: 22892 tris, 1 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 1.658 minz -1.030 (s=1.0856)",
+  "rest pose normalized to arms-down",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/frieza/model.glb (16.8 MB, 22892 tris)"
+ ],
+ "src_tris": 117436,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "0c3e72cc2ae24029a28fa875e854ee02.fbx",
+   "type": "EMPTY"
+  },
+  {
+   "name": "RootNode",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Icosphere.652",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Icosphere.652_Base_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Icosphere.652_Base_0.001",
+   "type": "MESH"
+  },
+  {
+   "name": "Icosphere.652_Base_0.002",
+   "type": "MESH"
+  },
+  {
+   "name": "Icosphere.652_Base_0.003",
+   "type": "MESH"
+  },
+  {
+   "name": "ZBrush_defualt_group",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ZBrush_defualt_group_Base_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Group16115",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Group16115_freezer_0",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  -0.04,
+  -0.187,
+  -0.201
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   2048,
+   2048
+  ],
+  [
+   "Image_1",
+   2048,
+   2048
+  ],
+  [
+   "Image_2",
+   2048,
+   2048
+  ],
+  [
+   "Image_3",
+   2048,
+   2048
+  ],
+  [
+   "Image_4",
+   2048,
+   2048
+  ],
+  [
+   "Image_5",
+   2048,
+   2048
+  ],
+  [
+   "Image_6",
+   2048,
+   2048
+  ],
+  [
+   "Image_7",
+   2048,
+   2048
+  ]
+ ],
+ "textures_resized": 0,
+ "norm_height": 1.658,
+ "norm_minz": -1.03,
+ "weight_methods": {
+  "ZBrush_defualt_group_Base_0": "auto"
+ },
+ "rig": "shared-19 (arm_angle 20)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "BeamBlast"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 16829012,
+ "final_tris": 22892,
+ "final_actions": [
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "BattleIntro",
+  "BeamBlast",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

@@ -1,0 +1,667 @@
+{
+ "slug": "ichigo-kurosaki",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/ichigo-kurosaki/model.glb",
+ "mode": "sidecar",
+ "warnings": [],
+ "steps": [
+  "imported: 110978 tris, 19 meshes, 1 armatures",
+  "after clean: 110898 tris, 18 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalize skipped (sidecar: rotations only, hosted model stays original)",
+  "sidecar: meshes removed, exporting skeleton+clips only",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/anim/ichigo-kurosaki.anim.glb (1.3 MB, 0 tris)"
+ ],
+ "src_tris": 110978,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "root",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GLTF_SceneRootNode",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Sketchfab_model_0",
+   "type": "EMPTY"
+  },
+  {
+   "name": "root_1",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GLTF_SceneRootNode_2",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Ichigo Skeleton_168_3",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GLTF_created_0_4",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GLTF_created_0",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "Object_171",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_174",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_177",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_180",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_183",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_186",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_189",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_192",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_195",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_198",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_201",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_204",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_207",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_210",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_213",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_216",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_219",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_222",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_7_7_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_7_7",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_8_8_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_8_8",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_9_9_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_9_9",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_11_11_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_11_11",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_12_12_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_12_12",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_13_13_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_13_13",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_14_14_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_14_14",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_15_15_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_15_15",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_16_16_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_16_16",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_17_17_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_17_17",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_18_18_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_18_18",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_19_19_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_19_19",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_20_20_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_20_20",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_21_21_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_21_21",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_23_23_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_23_23",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_25_25_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_25_25",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_27_27_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_27_27",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_29_29_correction",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_29_29",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Icosphere",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {
+  "GLTF_created_0": [
+   "GLTF_created_0_rootJoint",
+   "GLTF_created_0_rootJoint_5",
+   "ROOT_161_30",
+   "WAIST_154_31",
+   "THIGH_R_14_32",
+   "CLANK_R_13_33",
+   "TOE1_R_5_34",
+   "TOE2_R_4_35",
+   "CLANKROLL_R_6_36",
+   "CLOTH_F_00_R_8_37",
+   "CLOTH_F_01_R_7_38",
+   "CLOTH_F_02_R_10_39",
+   "CLOTH_F_03_R_9_40",
+   "CLOTH_F_04_R_12_41",
+   "CLOTH_F_05_R_11_42",
+   "EQUIPMENT_01_15_43",
+   "THIGH_L_26_44",
+   "CLANK_L_25_45",
+   "TOE1_L_17_46",
+   "TOE2_L_16_47",
+   "CLANKROLL_L_18_48",
+   "CLOTH_F_00_L_20_49",
+   "CLOTH_F_01_L_19_50",
+   "CLOTH_F_02_L_22_51",
+   "CLOTH_F_03_L_21_52",
+   "CLOTH_F_04_L_24_53",
+   "CLOTH_F_05_L_23_54",
+   "SPINE1_153_55",
+   "SPINE2_152_56",
+   "SPINE3_151_57",
+   "CLAVICLE_R_55_58",
+   "SHOULDER_R_52_59",
+   "ELBOW_R_51_60",
+   "ELBOWROLL_R_27_61",
+   "WRIST_R_49_62",
+   "EFFECT_R_28_63",
+   "F_FORE1_R_31_64",
+   "F_FORE2_R_30_65",
+   "F_FORE3_R_29_66",
+   "F_MIDDLE1_R_34_67",
+   "F_MIDDLE2_R_33_68",
+   "F_MIDDLE3_R_32_69",
+   "F_MEDICINAL1_R_37_70",
+   "F_MEDICINAL2_R_36_71",
+   "F_MEDICINAL3_R_35_72",
+   "F_LITTLE1_R_40_73",
+   "F_LITTLE2_R_39_74",
+   "F_LITTLE3_R_38_75",
+   "F_THUMB1_R_43_76",
+   "F_THUMB2_R_42_77",
+   "F_THUMB3_R_41_78",
+   "EQUIPMENT_00_44_79",
+   "EQUIPMENT_02_48_80",
+   "OPTION_00_45_81",
+   "OPTION_01_46_82",
+   "OPTION_02_47_83",
+   "CLOTH_G_00_R_50_84",
+   "CLAVICLEROLL_R_53_85",
+   "SHOULDER_RC_54_86",
+   "NECK_121_87",
+   "HEAD_120_88",
+   "FACE_61_89",
+   "EYE_60_90",
+   "EYEBALL_01_R_57_91",
+   "EYEBALL_02_R_56_92",
+   "EYEBALL_01_L_59_93",
+   "EYEBALL_02_L_58_94",
+   "HAIR_00_90_95",
+   "HAIR_01_63_96",
+   "HAIR_02_62_97",
+   "HAIR_03_65_98",
+   "HAIR_04_64_99",
+   "HAIR_05_67_100",
+   "HAIR_06_66_101",
+   "HAIR_07_69_102",
+   "HAIR_08_68_103",
+   "HAIR_09_71_104",
+   "HAIR_10_70_105",
+   "HAIR_11_73_106",
+   "HAIR_12_72_107",
+   "HAIR_13_75_108",
+   "HAIR_14_74_109",
+   "HAIR_15_77_110",
+   "HAIR_16_76_111",
+   "HAIR_17_79_112",
+   "HAIR_18_78_113",
+   "HAIR_19_81_114",
+   "HAIR_20_80_115",
+   "HAIR_21_83_116",
+   "HAIR_22_82_117",
+   "HAIR_23_85_118",
+   "HAIR_24_84_119",
+   "HAIR_25_87_120",
+   "HAIR_26_86_121",
+   "HAIR_27_89_122",
+   "HAIR_28_88_123",
+   "HAIR_200_119_124",
+   "HAIR_201_92_125",
+   "HAIR_203_91_126",
+   "HAIR_204_94_127",
+   "HAIR_205_93_128",
+   "HAIR_206_96_129",
+   "HAIR_207_95_130",
+   "HAIR_208_98_131",
+   "HAIR_209_97_132",
+   "HAIR_210_100_133",
+   "HAIR_211_99_134",
+   "HAIR_212_102_135",
+   "HAIR_213_101_136",
+   "HAIR_214_104_137",
+   "HAIR_215_103_138",
+   "HAIR_216_106_139",
+   "HAIR_217_105_140",
+   "HAIR_218_108_141",
+   "HAIR_219_107_142",
+   "HAIR_220_110_143",
+   "HAIR_221_109_144",
+   "HAIR_222_112_145",
+   "HAIR_223_111_146",
+   "HAIR_224_114_147",
+   "HAIR_225_113_148",
+   "HAIR_226_116_149",
+   "HAIR_227_115_150",
+   "HAIR_228_118_151",
+   "HAIR_229_117_152",
+   "CLAVICLE_L_145_153",
+   "SHOULDER_L_142_154",
+   "ELBOW_L_141_155",
+   "ELBOWROLL_L_122_156",
+   "WRIST_L_139_157",
+   "EFFECT_L_123_158",
+   "F_FORE1_L_126_159",
+   "F_FORE2_L_125_160",
+   "F_FORE3_L_124_161",
+   "F_MIDDLE1_L_129_162",
+   "F_MIDDLE2_L_128_163",
+   "F_MIDDLE3_L_127_164",
+   "F_MEDICINAL1_L_132_165",
+   "F_MEDICINAL2_L_131_166",
+   "F_MEDICINAL3_L_130_167",
+   "F_LITTLE1_L_135_168",
+   "F_LITTLE2_L_134_169",
+   "F_LITTLE3_L_133_170",
+   "F_THUMB1_L_138_171",
+   "F_THUMB2_L_137_172",
+   "F_THUMB3_L_136_173",
+   "CLOTH_G_00_L_140_174",
+   "CLAVICLEROLL_L_143_175",
+   "SHOULDER_LC_144_176",
+   "CLOTH_E_00_146_177",
+   "CLOTH_E_00_R_147_178",
+   "CLOTH_E_00_L_148_179",
+   "OPTION_10_150_180",
+   "OPTION_11_149_181",
+   "CLANK_IK.R_156_182",
+   "TOE1_IK.R_155_183",
+   "CLANK_IK.L_158_184",
+   "TOE1_IK.L_157_185",
+   "WRIST_IK.R_159_186",
+   "WRIST_IK.L_160_187"
+  ]
+ },
+ "src_actions": [],
+ "centroid": [
+  -0.124,
+  -0.065,
+  1.31
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   1024,
+   1024
+  ],
+  [
+   "Image_1",
+   1024,
+   1024
+  ],
+  [
+   "Image_10",
+   1024,
+   512
+  ],
+  [
+   "Image_11",
+   1024,
+   512
+  ],
+  [
+   "Image_12",
+   2048,
+   2048
+  ],
+  [
+   "Image_13",
+   1024,
+   1024
+  ],
+  [
+   "Image_14",
+   1024,
+   1024
+  ],
+  [
+   "Image_15",
+   1024,
+   1024
+  ],
+  [
+   "Image_16",
+   1024,
+   1024
+  ],
+  [
+   "Image_17",
+   1024,
+   1024
+  ],
+  [
+   "Image_18",
+   512,
+   512
+  ],
+  [
+   "Image_19",
+   1024,
+   1024
+  ],
+  [
+   "Image_2",
+   1024,
+   1024
+  ],
+  [
+   "Image_20",
+   1024,
+   1024
+  ],
+  [
+   "Image_21",
+   1024,
+   1024
+  ],
+  [
+   "Image_22",
+   1024,
+   1024
+  ],
+  [
+   "Image_23",
+   1024,
+   1024
+  ],
+  [
+   "Image_24",
+   1024,
+   1024
+  ],
+  [
+   "Image_25",
+   1024,
+   1024
+  ],
+  [
+   "Image_26",
+   1024,
+   1024
+  ],
+  [
+   "Image_27",
+   1024,
+   1024
+  ],
+  [
+   "Image_28",
+   2048,
+   2048
+  ],
+  [
+   "Image_29",
+   1024,
+   1024
+  ],
+  [
+   "Image_3",
+   1024,
+   1024
+  ],
+  [
+   "Image_30",
+   1024,
+   1024
+  ],
+  [
+   "Image_31",
+   1024,
+   1024
+  ],
+  [
+   "Image_32",
+   1024,
+   1024
+  ],
+  [
+   "Image_33",
+   1024,
+   1024
+  ],
+  [
+   "Image_4",
+   1024,
+   1024
+  ],
+  [
+   "Image_5",
+   1024,
+   1024
+  ],
+  [
+   "Image_6",
+   2048,
+   2048
+  ],
+  [
+   "Image_7",
+   1024,
+   1024
+  ],
+  [
+   "Image_8",
+   1024,
+   1024
+  ],
+  [
+   "Image_9",
+   2048,
+   1024
+  ]
+ ],
+ "textures_resized": 0,
+ "bone_map": {
+  "Hips": "WAIST_154_31",
+  "Spine": "SPINE1_153_55",
+  "Chest": "SPINE3_151_57",
+  "Neck": "NECK_121_87",
+  "Head": "HEAD_120_88",
+  "Shoulder.L": "CLAVICLE_L_145_153",
+  "Shoulder.R": "CLAVICLE_R_55_58",
+  "UpperArm.L": "SHOULDER_L_142_154",
+  "UpperArm.R": "SHOULDER_R_52_59",
+  "Forearm.L": "ELBOW_L_141_155",
+  "Forearm.R": "ELBOW_R_51_60",
+  "Thigh.L": "THIGH_L_26_44",
+  "Thigh.R": "THIGH_R_14_32",
+  "Shin.L": "CLANK_L_25_45",
+  "Shin.R": "CLANK_R_13_33",
+  "Foot.L": "TOE1_L_17_46",
+  "Foot.R": "TOE1_R_5_34"
+ },
+ "bone_map_count": 17,
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_armed",
+  "Basic2_armed",
+  "WaveSlash"
+ ],
+ "anim_mode": "NLA_TRACKS (retargeted v1 clips)",
+ "sidecar": true,
+ "out_size": 1269396,
+ "final_tris": 0,
+ "final_actions": [
+  "Basic1_armed",
+  "Basic2_armed",
+  "BattleIntro",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk",
+  "WaveSlash"
+ ],
+ "final_bones": {
+  "GLTF_created_0": 160
+ }
+}

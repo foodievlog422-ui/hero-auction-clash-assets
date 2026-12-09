@@ -1,0 +1,355 @@
+{
+ "slug": "wolverine",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/wolverine/model.glb",
+ "mode": "rig",
+ "warnings": [],
+ "steps": [
+  "imported: 35317 tris, 26 meshes, 0 armatures",
+  "dropped by name: Plane.007",
+  "after clean: 32797 tris, 25 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 12.233 minz -9.334 (s=0.1471)",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/wolverine/model.glb (13.9 MB, 32797 tris)"
+ ],
+ "src_tris": 35317,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Root",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.018",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.001",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.026",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.002",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.027",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.003",
+   "type": "MESH"
+  },
+  {
+   "name": "BezierCurve.001",
+   "type": "EMPTY"
+  },
+  {
+   "name": "BezierCurve.002",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.029",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.004",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.030",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.005",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.028",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.006",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.031",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.007",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.032",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.008",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.033",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.009",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.034",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.010",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.035",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.011",
+   "type": "MESH"
+  },
+  {
+   "name": "Group5.001",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Group5.002",
+   "type": "MESH"
+  },
+  {
+   "name": "Group5.003",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.036",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.012",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.037",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.013",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.038",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.014",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.039",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.015",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.040",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.016",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.041",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.017",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.042",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.019",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.043",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.020",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.044",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.021",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.045",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.022",
+   "type": "MESH"
+  },
+  {
+   "name": "Point.001",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Point.002",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Point.003",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Point.004",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Point.005",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Point.006",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Point.007",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Point.008",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Point.009",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Point.010",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.046",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.023",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.047",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Plane.024",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  0.067,
+  -0.655,
+  -0.367
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   4096,
+   4096
+  ],
+  [
+   "Image_1",
+   4096,
+   4096
+  ],
+  [
+   "Image_2",
+   1024,
+   1024
+  ]
+ ],
+ "textures_resized": 0,
+ "norm_height": 12.233,
+ "norm_minz": -9.334,
+ "weight_methods": {
+  "Plane.001": "auto",
+  "Plane.002": "auto",
+  "Plane.003": "auto",
+  "BezierCurve.002": "auto",
+  "Plane.004": "auto",
+  "Plane.005": "auto",
+  "Plane.006": "auto",
+  "Plane.008": "auto",
+  "Plane.009": "auto",
+  "Plane.010": "auto",
+  "Plane.011": "auto",
+  "Group5.002": "auto",
+  "Group5.003": "auto",
+  "Plane.012": "auto",
+  "Plane.013": "auto",
+  "Plane.014": "auto",
+  "Plane.015": "auto",
+  "Plane.016": "auto",
+  "Plane.017": "auto",
+  "Plane.019": "auto",
+  "Plane.020": "auto",
+  "Plane.021": "auto",
+  "Plane.022": "auto",
+  "Plane.023": "auto",
+  "Plane.024": "auto"
+ },
+ "rig": "shared-19 (arm_angle 10)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_armed",
+  "Basic2_armed",
+  "SpinAttack"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 13858376,
+ "final_tris": 32797,
+ "final_actions": [
+  "Basic1_armed",
+  "Basic2_armed",
+  "BattleIntro",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "SpinAttack",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

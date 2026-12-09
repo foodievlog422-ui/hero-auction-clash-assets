@@ -1,0 +1,303 @@
+{
+ "slug": "iron-man",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/iron-man/model.glb",
+ "mode": "rig",
+ "warnings": [
+  "Subdivision_Surface_893_Mat.2_0: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_893_Mat.2_0.001: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_894_Mat_0: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_894_Mat_0.001: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_894_Mat_0.002: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_894_Mat_0.003: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_894_Mat_0.004: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_894_Mat_0.005: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_894_Mat_0.006: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_894_Mat_0.007: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_894_Mat_0.008: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_894_Mat_0.009: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_894_Mat_0.010: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_379_Mat.1_0: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_379_Mat.1_0.001: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_379_Mat.1_0.002: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_379_Mat.1_0.003: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_379_Mat.1_0.004: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_379_Mat.1_0.005: 100.0% verts unweighted by heat -> proximity",
+  "Subdivision_Surface_379_Mat.1_0.006: 100.0% verts unweighted by heat -> proximity",
+  "Retopo_Subdivision_Surface_830_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd: 100.0% verts unweighted by heat -> proximity",
+  "Retopo_Subdivision_Surface_829_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd: 100.0% verts unweighted by heat -> proximity",
+  "Retopo_Subdivision_Surface_828_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd: 100.0% verts unweighted by heat -> proximity",
+  "Retopo_Subdivision_Surface_827_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd: 100.0% verts unweighted by heat -> proximity"
+ ],
+ "steps": [
+  "imported: 2245391 tris, 28 meshes, 0 armatures",
+  "after clean: 2245391 tris, 28 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 1.793 minz -0.003 (s=1.0041)",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/iron-man/model.glb (127.3 MB, 2245391 tris)"
+ ],
+ "src_tris": 2245391,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "629000f0fa3c48be80cac5c6a8286efc.fbx",
+   "type": "EMPTY"
+  },
+  {
+   "name": "RootNode",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Subdivision_Surface_893",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Subdivision_Surface_893_Mat.2_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_893_Mat.2_0.001",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_894",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Subdivision_Surface_894_Mat_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_894_Mat_0.001",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_894_Mat_0.002",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_894_Mat_0.003",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_894_Mat_0.004",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_894_Mat_0.005",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_894_Mat_0.006",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_894_Mat_0.007",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_894_Mat_0.008",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_894_Mat_0.009",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_894_Mat_0.010",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_379",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Subdivision_Surface_379_Mat.1_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_379_Mat.1_0.001",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_379_Mat.1_0.002",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_379_Mat.1_0.003",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_379_Mat.1_0.004",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_379_Mat.1_0.005",
+   "type": "MESH"
+  },
+  {
+   "name": "Subdivision_Surface_379_Mat.1_0.006",
+   "type": "MESH"
+  },
+  {
+   "name": "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+   "type": "EMPTY"
+  },
+  {
+   "name": "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+   "type": "MESH"
+  },
+  {
+   "name": "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_5",
+   "type": "EMPTY"
+  },
+  {
+   "name": "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_5_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+   "type": "MESH"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_831",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_831_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+   "type": "MESH"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_830",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_830_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+   "type": "MESH"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_829",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_829_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+   "type": "MESH"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_828",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_828_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+   "type": "MESH"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_827",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_827_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+   "type": "MESH"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_826",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Retopo_Subdivision_Surface_826_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  0.001,
+  -0.063,
+  0.807
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   4096,
+   4096
+  ],
+  [
+   "Image_1",
+   4096,
+   4096
+  ],
+  [
+   "Image_2",
+   4096,
+   4096
+  ],
+  [
+   "Image_3",
+   4096,
+   4096
+  ]
+ ],
+ "textures_resized": 0,
+ "norm_height": 1.793,
+ "norm_minz": -0.003,
+ "weight_methods": {
+  "Subdivision_Surface_893_Mat.2_0": "proximity",
+  "Subdivision_Surface_893_Mat.2_0.001": "proximity",
+  "Subdivision_Surface_894_Mat_0": "proximity",
+  "Subdivision_Surface_894_Mat_0.001": "proximity",
+  "Subdivision_Surface_894_Mat_0.002": "proximity",
+  "Subdivision_Surface_894_Mat_0.003": "proximity",
+  "Subdivision_Surface_894_Mat_0.004": "proximity",
+  "Subdivision_Surface_894_Mat_0.005": "proximity",
+  "Subdivision_Surface_894_Mat_0.006": "proximity",
+  "Subdivision_Surface_894_Mat_0.007": "proximity",
+  "Subdivision_Surface_894_Mat_0.008": "proximity",
+  "Subdivision_Surface_894_Mat_0.009": "proximity",
+  "Subdivision_Surface_894_Mat_0.010": "proximity",
+  "Subdivision_Surface_379_Mat.1_0": "proximity",
+  "Subdivision_Surface_379_Mat.1_0.001": "proximity",
+  "Subdivision_Surface_379_Mat.1_0.002": "proximity",
+  "Subdivision_Surface_379_Mat.1_0.003": "proximity",
+  "Subdivision_Surface_379_Mat.1_0.004": "proximity",
+  "Subdivision_Surface_379_Mat.1_0.005": "proximity",
+  "Subdivision_Surface_379_Mat.1_0.006": "proximity",
+  "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd": "auto",
+  "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_5_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd": "auto",
+  "Retopo_Subdivision_Surface_831_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd": "auto",
+  "Retopo_Subdivision_Surface_830_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd": "proximity",
+  "Retopo_Subdivision_Surface_829_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd": "proximity",
+  "Retopo_Subdivision_Surface_828_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd": "proximity",
+  "Retopo_Subdivision_Surface_827_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd": "proximity",
+  "Retopo_Subdivision_Surface_826_\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd": "auto"
+ },
+ "rig": "shared-19 (arm_angle 10)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "ComboRush"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 127295456,
+ "final_tris": 2245391,
+ "final_actions": [
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "BattleIntro",
+  "ComboRush",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

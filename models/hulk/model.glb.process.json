@@ -1,0 +1,115 @@
+{
+ "slug": "hulk",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/hulk/model.glb",
+ "mode": "rig",
+ "warnings": [
+  "Object_6: 3.7% verts unweighted by heat -> proximity",
+  "Object_7: 100.0% verts unweighted by heat -> proximity"
+ ],
+ "steps": [
+  "imported: 19286 tris, 6 meshes, 0 armatures",
+  "after clean: 19286 tris, 6 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 0.585 minz 0.012 (s=3.0794)",
+  "arm pose sign flipped after check",
+  "rest pose normalized to arms-down",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/hulk/model.glb (1.2 MB, 19286 tris)"
+ ],
+ "src_tris": 19286,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Hulk.obj.cleaner.materialmerger.gles",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_2",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_3",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_4",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_5",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_6",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_7",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  0.419,
+  -0.103,
+  0.356
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   1024,
+   1024
+  ],
+  [
+   "Image_1",
+   512,
+   512
+  ]
+ ],
+ "textures_resized": 0,
+ "norm_height": 0.585,
+ "norm_minz": 0.012,
+ "weight_methods": {
+  "Object_2": "auto",
+  "Object_3": "auto",
+  "Object_4": "auto",
+  "Object_5": "auto",
+  "Object_6": "proximity",
+  "Object_7": "proximity"
+ },
+ "rig": "shared-19 (arm_angle 90)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "GroundSlam"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 1216652,
+ "final_tris": 19286,
+ "final_actions": [
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "BattleIntro",
+  "GroundSlam",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

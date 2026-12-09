@@ -1,0 +1,125 @@
+{
+ "slug": "piccolo",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/piccolo/model.glb",
+ "mode": "rig",
+ "warnings": [
+  "Object_4: 29.2% verts unweighted by heat -> proximity",
+  "Object_6: 100.0% verts unweighted by heat -> proximity"
+ ],
+ "steps": [
+  "imported: 3620 tris, 5 meshes, 0 armatures",
+  "after clean: 3620 tris, 5 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 7.792 minz 0.029 (s=0.2310)",
+  "arm pose sign flipped after check",
+  "rest pose normalized to arms-down",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/piccolo/model.glb (0.5 MB, 3620 tris)"
+ ],
+ "src_tris": 3620,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Piccolo.obj.cleaner.materialmerger.gles",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_2",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_3",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_4",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_5",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_6",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  0.0,
+  -0.008,
+  5.281
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   128,
+   128
+  ],
+  [
+   "Image_1",
+   64,
+   64
+  ],
+  [
+   "Image_2",
+   64,
+   64
+  ],
+  [
+   "Image_3",
+   256,
+   256
+  ],
+  [
+   "Image_4",
+   256,
+   256
+  ]
+ ],
+ "textures_resized": 0,
+ "norm_height": 7.792,
+ "norm_minz": 0.029,
+ "weight_methods": {
+  "Object_2": "auto",
+  "Object_3": "auto",
+  "Object_4": "proximity",
+  "Object_5": "auto",
+  "Object_6": "proximity"
+ },
+ "rig": "shared-19 (arm_angle 90)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "BeamBlast"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 465732,
+ "final_tris": 3620,
+ "final_actions": [
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "BattleIntro",
+  "BeamBlast",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

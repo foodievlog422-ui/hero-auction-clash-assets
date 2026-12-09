@@ -1,0 +1,458 @@
+{
+ "slug": "toji-fushiguro",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/toji-fushiguro/model.glb",
+ "mode": "sidecar",
+ "warnings": [],
+ "steps": [
+  "imported: 252272 tris, 35 meshes, 1 armatures",
+  "after clean: 252192 tris, 34 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalize skipped (sidecar: rotations only, hosted model stays original)",
+  "sidecar: meshes removed, exporting skeleton+clips only",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/anim/toji-fushiguro.anim.glb (1.3 MB, 0 tris)"
+ ],
+ "src_tris": 252272,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "root",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GLTF_SceneRootNode",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Toji Fushiguro Rig_166",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GLTF_created_0",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "Object_7",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_8",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_10",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_11",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_12",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_14",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_15",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_16",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_17",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_18",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_19",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_20",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_22",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_23",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_24",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_25",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_26",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_28",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_29",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_30",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_32",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_33",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_34",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_35",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_36",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_37",
+   "type": "MESH"
+  },
+  {
+   "name": "hair_157",
+   "type": "EMPTY"
+  },
+  {
+   "name": "hands_158",
+   "type": "EMPTY"
+  },
+  {
+   "name": "head_159",
+   "type": "EMPTY"
+  },
+  {
+   "name": "pants_160",
+   "type": "EMPTY"
+  },
+  {
+   "name": "shirt_161",
+   "type": "EMPTY"
+  },
+  {
+   "name": "shoes_162",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Sword Rig_165",
+   "type": "EMPTY"
+  },
+  {
+   "name": "sword_163",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_40",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_41",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_42",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_43",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_44",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_45",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_46",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_47",
+   "type": "MESH"
+  },
+  {
+   "name": "Icosphere",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {
+  "GLTF_created_0": [
+   "GLTF_created_0_rootJoint",
+   "spine_156",
+   "spine.001_143",
+   "spine.002_142",
+   "spine.003_141",
+   "spine.004_94",
+   "spine.005_93",
+   "spine.006_92",
+   "face_91",
+   "nose_4",
+   "nose.001_3",
+   "nose.002_2",
+   "nose.003_1",
+   "nose.004_0",
+   "lip.T.L_6",
+   "lip.T.L.001_5",
+   "lip.B.L_8",
+   "lip.B.L.001_7",
+   "jaw_11",
+   "chin_10",
+   "chin.001_9",
+   "ear.L_16",
+   "ear.L.001_15",
+   "ear.L.002_14",
+   "ear.L.003_13",
+   "ear.L.004_12",
+   "ear.R_21",
+   "ear.R.001_20",
+   "ear.R.002_19",
+   "ear.R.003_18",
+   "ear.R.004_17",
+   "lip.T.R_23",
+   "lip.T.R.001_22",
+   "lip.B.R_25",
+   "lip.B.R.001_24",
+   "brow.B.L_29",
+   "brow.B.L.001_28",
+   "brow.B.L.002_27",
+   "brow.B.L.003_26",
+   "lid.T.L_37",
+   "lid.T.L.001_36",
+   "lid.T.L.002_35",
+   "lid.T.L.003_34",
+   "lid.B.L_33",
+   "lid.B.L.001_32",
+   "lid.B.L.002_31",
+   "lid.B.L.003_30",
+   "brow.B.R_41",
+   "brow.B.R.001_40",
+   "brow.B.R.002_39",
+   "brow.B.R.003_38",
+   "lid.T.R_49",
+   "lid.T.R.001_48",
+   "lid.T.R.002_47",
+   "lid.T.R.003_46",
+   "lid.B.R_45",
+   "lid.B.R.001_44",
+   "lid.B.R.002_43",
+   "lid.B.R.003_42",
+   "forehead.L_62",
+   "forehead.L.001_61",
+   "forehead.L.002_60",
+   "temple.L_59",
+   "jaw.L_58",
+   "jaw.L.001_57",
+   "chin.L_56",
+   "cheek.B.L_55",
+   "cheek.B.L.001_54",
+   "brow.T.L_53",
+   "brow.T.L.001_52",
+   "brow.T.L.002_51",
+   "brow.T.L.003_50",
+   "forehead.R_75",
+   "forehead.R.001_74",
+   "forehead.R.002_73",
+   "temple.R_72",
+   "jaw.R_71",
+   "jaw.R.001_70",
+   "chin.R_69",
+   "cheek.B.R_68",
+   "cheek.B.R.001_67",
+   "brow.T.R_66",
+   "brow.T.R.001_65",
+   "brow.T.R.002_64",
+   "brow.T.R.003_63",
+   "eye.L_76",
+   "eye.R_77",
+   "cheek.T.L_81",
+   "cheek.T.L.001_80",
+   "nose.L_79",
+   "nose.L.001_78",
+   "cheek.T.R_85",
+   "cheek.T.R.001_84",
+   "nose.R_83",
+   "nose.R.001_82",
+   "teeth.T_86",
+   "teeth.B_87",
+   "tongue_90",
+   "tongue.001_89",
+   "tongue.002_88",
+   "shoulder.L_117",
+   "upper_arm.L_116",
+   "forearm.L_115",
+   "hand.L_114",
+   "palm.01.L_98",
+   "f_index.01.L_97",
+   "f_index.02.L_96",
+   "f_index.03.L_95",
+   "thumb.01.L_101",
+   "thumb.02.L_100",
+   "thumb.03.L_99",
+   "palm.02.L_105",
+   "f_middle.01.L_104",
+   "f_middle.02.L_103",
+   "f_middle.03.L_102",
+   "palm.03.L_109",
+   "f_ring.01.L_108",
+   "f_ring.02.L_107",
+   "f_ring.03.L_106",
+   "palm.04.L_113",
+   "f_pinky.01.L_112",
+   "f_pinky.02.L_111",
+   "f_pinky.03.L_110",
+   "shoulder.R_140",
+   "upper_arm.R_139",
+   "forearm.R_138",
+   "hand.R_137",
+   "palm.01.R_121",
+   "f_index.01.R_120",
+   "f_index.02.R_119",
+   "f_index.03.R_118",
+   "thumb.01.R_124",
+   "thumb.02.R_123",
+   "thumb.03.R_122",
+   "palm.02.R_128",
+   "f_middle.01.R_127",
+   "f_middle.02.R_126",
+   "f_middle.03.R_125",
+   "palm.03.R_132",
+   "f_ring.01.R_131",
+   "f_ring.02.R_130",
+   "f_ring.03.R_129",
+   "palm.04.R_136",
+   "f_pinky.01.R_135",
+   "f_pinky.02.R_134",
+   "f_pinky.03.R_133",
+   "pelvis.L_144",
+   "pelvis.R_145",
+   "thigh.L_150",
+   "shin.L_149",
+   "foot.L_148",
+   "toe.L_146",
+   "heel.02.L_147",
+   "thigh.R_155",
+   "shin.R_154",
+   "foot.R_153",
+   "toe.R_151",
+   "heel.02.R_152"
+  ]
+ },
+ "src_actions": [],
+ "centroid": [
+  -0.021,
+  -0.048,
+  1.254
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   4096,
+   4096
+  ],
+  [
+   "Image_1",
+   4096,
+   4096
+  ],
+  [
+   "Image_2",
+   4096,
+   4096
+  ],
+  [
+   "Image_3",
+   4096,
+   4096
+  ],
+  [
+   "Image_4",
+   4096,
+   4096
+  ]
+ ],
+ "textures_resized": 0,
+ "bone_map": {
+  "Hips": "spine_156",
+  "Spine": "spine.002_142",
+  "Chest": "spine.004_94",
+  "Neck": "spine.006_92",
+  "Head": "face_91",
+  "Shoulder.L": "shoulder.L_117",
+  "Shoulder.R": "shoulder.R_140",
+  "UpperArm.L": "upper_arm.L_116",
+  "UpperArm.R": "upper_arm.R_139",
+  "Forearm.L": "forearm.L_115",
+  "Forearm.R": "forearm.R_138",
+  "Hand.L": "hand.L_114",
+  "Hand.R": "hand.R_137",
+  "Thigh.L": "thigh.L_150",
+  "Thigh.R": "thigh.R_155",
+  "Shin.L": "shin.L_149",
+  "Shin.R": "shin.R_154",
+  "Foot.L": "foot.L_148",
+  "Foot.R": "foot.R_153"
+ },
+ "bone_map_count": 19,
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_armed",
+  "Basic2_armed",
+  "SpinAttack"
+ ],
+ "anim_mode": "NLA_TRACKS (retargeted v1 clips)",
+ "sidecar": true,
+ "out_size": 1256260,
+ "final_tris": 0,
+ "final_actions": [
+  "Basic1_armed",
+  "Basic2_armed",
+  "BattleIntro",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "SpinAttack",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "GLTF_created_0": 158
+ }
+}

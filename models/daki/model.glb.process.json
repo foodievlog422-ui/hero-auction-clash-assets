@@ -1,0 +1,79 @@
+{
+ "slug": "daki",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/daki/extracted/source/model.glb",
+ "mode": "rig",
+ "warnings": [
+  "mesh_0: 100.0% verts unweighted by heat -> proximity"
+ ],
+ "steps": [
+  "imported: 545650 tris, 1 meshes, 0 armatures",
+  "after clean: 545650 tris, 1 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 2.000 minz -1.000 (s=0.9000)",
+  "rest pose normalized to arms-down",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/daki/model.glb (53.2 MB, 545650 tris)"
+ ],
+ "src_tris": 545650,
+ "src_objects": [
+  {
+   "name": "Node_1",
+   "type": "EMPTY"
+  },
+  {
+   "name": "mesh_0",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   4096,
+   4096
+  ]
+ ],
+ "textures_resized": 0,
+ "norm_height": 2.0,
+ "norm_minz": -1.0,
+ "weight_methods": {
+  "mesh_0": "proximity"
+ },
+ "rig": "shared-19 (arm_angle 15)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "WaveSlash"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 53190016,
+ "final_tris": 545650,
+ "final_actions": [
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "BattleIntro",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk",
+  "WaveSlash"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

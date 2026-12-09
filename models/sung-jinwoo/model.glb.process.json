@@ -1,0 +1,72 @@
+{
+ "slug": "sung-jinwoo",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/sung-jinwoo/extracted/source/model.glb",
+ "mode": "rig",
+ "warnings": [
+  "Mesh10: 100.0% verts unweighted by heat -> proximity"
+ ],
+ "steps": [
+  "imported: 430226 tris, 1 meshes, 0 armatures",
+  "after clean: 430226 tris, 1 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 1.899 minz -0.951 (s=0.9481)",
+  "rest pose normalized to arms-down",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/sung-jinwoo/model.glb (62.1 MB, 430226 tris)"
+ ],
+ "src_tris": 430226,
+ "src_objects": [
+  {
+   "name": "Node_1",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Mesh10",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  -0.001,
+  0.001,
+  -0.002
+ ],
+ "textures_resized": 0,
+ "norm_height": 1.899,
+ "norm_minz": -0.951,
+ "weight_methods": {
+  "Mesh10": "proximity"
+ },
+ "rig": "shared-19 (arm_angle 20)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_armed",
+  "Basic2_armed",
+  "ComboRush"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 62104412,
+ "final_tris": 430226,
+ "final_actions": [
+  "Basic1_armed",
+  "Basic2_armed",
+  "BattleIntro",
+  "ComboRush",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

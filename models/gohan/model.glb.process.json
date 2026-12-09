@@ -1,0 +1,124 @@
+{
+ "slug": "gohan",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/gohan/model.glb",
+ "mode": "rig",
+ "warnings": [
+  "Object_3: 100.0% verts unweighted by heat -> proximity",
+  "Object_6: 16.6% verts unweighted by heat -> proximity"
+ ],
+ "steps": [
+  "imported: 4556 tris, 5 meshes, 0 armatures",
+  "after clean: 4556 tris, 5 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 48.303 minz 0.131 (s=0.0373)",
+  "rest pose normalized to arms-down",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/gohan/model.glb (0.5 MB, 4556 tris)"
+ ],
+ "src_tris": 4556,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Gohan.obj.cleaner.materialmerger.gles",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_2",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_3",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_4",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_5",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_6",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  -0.351,
+  -0.811,
+  25.662
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   256,
+   256
+  ],
+  [
+   "Image_1",
+   256,
+   256
+  ],
+  [
+   "Image_2",
+   256,
+   256
+  ],
+  [
+   "Image_3",
+   256,
+   256
+  ],
+  [
+   "Image_4",
+   512,
+   128
+  ]
+ ],
+ "textures_resized": 0,
+ "norm_height": 48.303,
+ "norm_minz": 0.131,
+ "weight_methods": {
+  "Object_2": "auto",
+  "Object_3": "proximity",
+  "Object_4": "auto",
+  "Object_5": "auto",
+  "Object_6": "proximity"
+ },
+ "rig": "shared-19 (arm_angle 15)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "BeamBlast"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 497668,
+ "final_tris": 4556,
+ "final_actions": [
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "BattleIntro",
+  "BeamBlast",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

@@ -1,0 +1,359 @@
+{
+ "slug": "cha-hae-in",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/cha-hae-in/model.glb",
+ "mode": "rig",
+ "warnings": [
+  "ChaHaeInOriginal_Eye0_5_0: 100.0% verts unweighted by heat -> proximity",
+  "ChaHaeInOriginal_Eye1_13_0: 18.5% verts unweighted by heat -> proximity",
+  "ChaHaeInOriginal_Weapon0_PFV_17_0: 100.0% verts unweighted by heat -> proximity",
+  "ChaHaeInOriginal_Eye0_001_22_0: 28.0% verts unweighted by heat -> proximity",
+  "_Face0_NLOD0_001_24_0: 100.0% verts unweighted by heat -> proximity",
+  "ChaHaeInOriginal_Hair0_NLOD0_001_26_0: 8.4% verts unweighted by heat -> proximity",
+  "ChaHaeInOriginal_Eye1_001_28_0: 100.0% verts unweighted by heat -> proximity",
+  "ChaHaeInOriginal_Body0_NLOD0_001_30_0: 100.0% verts unweighted by heat -> proximity"
+ ],
+ "steps": [
+  "imported: 35688 tris, 14 meshes, 0 armatures",
+  "after clean: 35688 tris, 14 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 12.286 minz -0.113 (s=0.1465)",
+  "rest pose normalized to arms-down",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/cha-hae-in/model.glb (3.3 MB, 35688 tris)"
+ ],
+ "src_tris": 35688,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "b551547d47e1407ba05bdc31779d7ac9.abc.cleaner.materialmerger.gle",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_2",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_3",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_4",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_5",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_7",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Accessory0_NLOD1_3_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_9",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.001",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_11",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Eye0_5_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_13",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.002",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_15",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Accessory0_NLOD0_7_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_17",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.003",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_19",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Accessory0_NLOD3_9_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_21",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.004",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_23",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Accessory0_NLOD2_11_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_25",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.005",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_27",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Eye1_13_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_29",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.006",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_31",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Weapon1_085_15_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_33",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.007",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_35",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Weapon0_PFV_17_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_37",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_38",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.008",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_40",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Accessory0_NLOD0_001_20_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_42",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.009",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_44",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Eye0_001_22_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_46",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.010",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_48",
+   "type": "EMPTY"
+  },
+  {
+   "name": "_Face0_NLOD0_001_24_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_50",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.011",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_52",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Hair0_NLOD0_001_26_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_54",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.012",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_56",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Eye1_001_28_0",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_58",
+   "type": "EMPTY"
+  },
+  {
+   "name": "TimeframeMainGroup.013",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_60",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ChaHaeInOriginal_Body0_NLOD0_001_30_0",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  0.373,
+  0.238,
+  7.725
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   1024,
+   1024
+  ],
+  [
+   "Image_1",
+   256,
+   256
+  ],
+  [
+   "Image_2",
+   1024,
+   1024
+  ],
+  [
+   "Image_3",
+   1024,
+   1024
+  ],
+  [
+   "Image_4",
+   1024,
+   1024
+  ]
+ ],
+ "textures_resized": 0,
+ "norm_height": 12.286,
+ "norm_minz": -0.113,
+ "weight_methods": {
+  "ChaHaeInOriginal_Accessory0_NLOD1_3_0": "auto",
+  "ChaHaeInOriginal_Eye0_5_0": "proximity",
+  "ChaHaeInOriginal_Accessory0_NLOD0_7_0": "auto",
+  "ChaHaeInOriginal_Accessory0_NLOD3_9_0": "auto",
+  "ChaHaeInOriginal_Accessory0_NLOD2_11_0": "auto",
+  "ChaHaeInOriginal_Eye1_13_0": "proximity",
+  "ChaHaeInOriginal_Weapon1_085_15_0": "auto",
+  "ChaHaeInOriginal_Weapon0_PFV_17_0": "proximity",
+  "ChaHaeInOriginal_Accessory0_NLOD0_001_20_0": "auto",
+  "ChaHaeInOriginal_Eye0_001_22_0": "proximity",
+  "_Face0_NLOD0_001_24_0": "proximity",
+  "ChaHaeInOriginal_Hair0_NLOD0_001_26_0": "proximity",
+  "ChaHaeInOriginal_Eye1_001_28_0": "proximity",
+  "ChaHaeInOriginal_Body0_NLOD0_001_30_0": "proximity"
+ },
+ "rig": "shared-19 (arm_angle 15)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_armed",
+  "Basic2_armed",
+  "SpinAttack"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 3309104,
+ "final_tris": 35688,
+ "final_actions": [
+  "Basic1_armed",
+  "Basic2_armed",
+  "BattleIntro",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "SpinAttack",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

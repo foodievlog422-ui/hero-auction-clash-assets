@@ -1,0 +1,421 @@
+{
+ "slug": "kokushibo",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/kokushibo/model.glb",
+ "mode": "sidecar",
+ "warnings": [],
+ "steps": [
+  "imported: 30922 tris, 19 meshes, 1 armatures",
+  "dropped ground slab: Object_97",
+  "dropped far prop: Object_99",
+  "after clean: 29880 tris, 16 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalize skipped (sidecar: rotations only, hosted model stays original)",
+  "sidecar: meshes removed, exporting skeleton+clips only",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/anim/kokushibo.anim.glb (0.6 MB, 0 tris)"
+ ],
+ "src_tris": 30922,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "root",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GLTF_SceneRootNode",
+   "type": "EMPTY"
+  },
+  {
+   "name": "metarig_71",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GLTF_created_0",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "Object_7",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_8",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_9",
+   "type": "MESH"
+  },
+  {
+   "name": "Kokushibo_70",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Kokushibo_Katana_72",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_81",
+   "type": "MESH"
+  },
+  {
+   "name": "Kokushibo_Saya_73",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_83",
+   "type": "MESH"
+  },
+  {
+   "name": "Wall_75",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_85",
+   "type": "MESH"
+  },
+  {
+   "name": "Railing_76",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_87",
+   "type": "MESH"
+  },
+  {
+   "name": "BalconyFloor_77",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_89",
+   "type": "MESH"
+  },
+  {
+   "name": "Door_78",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_91",
+   "type": "MESH"
+  },
+  {
+   "name": "Door.001_79",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_93",
+   "type": "MESH"
+  },
+  {
+   "name": "Lamp_80",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_95",
+   "type": "MESH"
+  },
+  {
+   "name": "Floor_81",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_97",
+   "type": "MESH"
+  },
+  {
+   "name": "Moon_82",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_99",
+   "type": "MESH"
+  },
+  {
+   "name": "Lamp.001_85",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_101",
+   "type": "MESH"
+  },
+  {
+   "name": "Door.002_86",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_103",
+   "type": "MESH"
+  },
+  {
+   "name": "Door.003_87",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_105",
+   "type": "MESH"
+  },
+  {
+   "name": "DoorFrame.001_88",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_107",
+   "type": "MESH"
+  },
+  {
+   "name": "DoorFrame_89",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_109",
+   "type": "MESH"
+  },
+  {
+   "name": "Icosphere",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {
+  "GLTF_created_0": [
+   "GLTF_created_0_rootJoint",
+   "spine_69",
+   "spine.001_56",
+   "spine.002_55",
+   "spine.003_54",
+   "spine.004_3",
+   "spine.005_2",
+   "spine.006_1",
+   "face_0",
+   "shoulder.L_27",
+   "upper_arm.L_26",
+   "forearm.L_25",
+   "hand.L_23",
+   "hand.L.001_7",
+   "hand.L.011_6",
+   "hand.L.012_5",
+   "hand.L.013_4",
+   "hand.L.002_11",
+   "hand.L.005_10",
+   "hand.L.006_9",
+   "hand.L.007_8",
+   "hand.L.003_15",
+   "hand.L.008_14",
+   "hand.L.009_13",
+   "hand.L.010_12",
+   "hand.L.004_19",
+   "hand.L.014_18",
+   "hand.L.015_17",
+   "hand.L.016_16",
+   "hand.L.017_22",
+   "hand.L.018_21",
+   "hand.L.019_20",
+   "forearm.L.001_24",
+   "breast.L_28",
+   "shoulder.R_52",
+   "upper_arm.R_51",
+   "forearm.R_50",
+   "hand.R_48",
+   "hand.R.001_32",
+   "hand.R.011_31",
+   "hand.R.012_30",
+   "hand.R.013_29",
+   "hand.R.002_36",
+   "hand.R.005_35",
+   "hand.R.006_34",
+   "hand.R.007_33",
+   "hand.R.003_40",
+   "hand.R.008_39",
+   "hand.R.009_38",
+   "hand.R.010_37",
+   "hand.R.004_44",
+   "hand.R.014_43",
+   "hand.R.015_42",
+   "hand.R.016_41",
+   "hand.R.017_47",
+   "hand.R.018_46",
+   "hand.R.019_45",
+   "forearm.R.001_49",
+   "breast.R_53",
+   "pelvis.L_57",
+   "thigh.L_62",
+   "shin.L_61",
+   "foot.L_60",
+   "toe.L_58",
+   "heel.02.L_59",
+   "pelvis.R_63",
+   "thigh.R_68",
+   "shin.R_67",
+   "foot.R_66",
+   "toe.R_64",
+   "heel.02.R_65"
+  ]
+ },
+ "src_actions": [],
+ "centroid": [
+  -0.252,
+  1.354,
+  1.191
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   4096,
+   4096
+  ],
+  [
+   "Image_1",
+   4096,
+   4096
+  ],
+  [
+   "Image_10",
+   4096,
+   4096
+  ],
+  [
+   "Image_11",
+   4096,
+   4096
+  ],
+  [
+   "Image_12",
+   1024,
+   512
+  ],
+  [
+   "Image_13",
+   1024,
+   1024
+  ],
+  [
+   "Image_14",
+   1024,
+   1024
+  ],
+  [
+   "Image_15",
+   1024,
+   1024
+  ],
+  [
+   "Image_16",
+   1024,
+   1024
+  ],
+  [
+   "Image_17",
+   1024,
+   1024
+  ],
+  [
+   "Image_18",
+   1024,
+   1024
+  ],
+  [
+   "Image_19",
+   512,
+   256
+  ],
+  [
+   "Image_2",
+   4096,
+   4096
+  ],
+  [
+   "Image_20",
+   2048,
+   1024
+  ],
+  [
+   "Image_3",
+   4096,
+   4096
+  ],
+  [
+   "Image_4",
+   4096,
+   4096
+  ],
+  [
+   "Image_5",
+   4096,
+   4096
+  ],
+  [
+   "Image_6",
+   4096,
+   4096
+  ],
+  [
+   "Image_7",
+   4096,
+   4096
+  ],
+  [
+   "Image_8",
+   4096,
+   4096
+  ],
+  [
+   "Image_9",
+   4096,
+   4096
+  ]
+ ],
+ "textures_resized": 0,
+ "bone_map": {
+  "Hips": "spine_69",
+  "Spine": "spine.002_55",
+  "Chest": "spine.004_3",
+  "Neck": "spine.006_1",
+  "Head": "face_0",
+  "Shoulder.L": "shoulder.L_27",
+  "UpperArm.L": "upper_arm.L_26",
+  "Forearm.L": "forearm.L_25",
+  "Hand.L": "hand.L_23",
+  "Thigh.L": "thigh.L_62",
+  "Shin.L": "shin.L_61",
+  "Foot.L": "foot.L_60",
+  "Shoulder.R": "shoulder.R_52",
+  "UpperArm.R": "upper_arm.R_51",
+  "Forearm.R": "forearm.R_50",
+  "Hand.R": "hand.R_48",
+  "Thigh.R": "thigh.R_68",
+  "Shin.R": "shin.R_67",
+  "Foot.R": "foot.R_66"
+ },
+ "bone_map_count": 19,
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_armed",
+  "Basic2_armed",
+  "ElementNova"
+ ],
+ "anim_mode": "NLA_TRACKS (retargeted v1 clips)",
+ "sidecar": true,
+ "out_size": 578936,
+ "final_tris": 0,
+ "final_actions": [
+  "Basic1_armed",
+  "Basic2_armed",
+  "BattleIntro",
+  "ElementNova",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "GLTF_created_0": 71
+ }
+}

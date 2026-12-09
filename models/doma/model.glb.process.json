@@ -1,0 +1,114 @@
+{
+ "slug": "doma",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/doma/model.glb",
+ "mode": "rig",
+ "warnings": [],
+ "steps": [
+  "imported: 16734 tris, 4 meshes, 0 armatures",
+  "pre-rotated X by 90 deg",
+  "dropped by name: Object_9",
+  "dropped far prop: Object_11",
+  "after clean: 6230 tris, 2 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 1.018 minz -0.362 (s=1.7679)",
+  "rest pose normalized to arms-down",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/doma/model.glb (0.5 MB, 6230 tris)"
+ ],
+ "src_tris": 16734,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "root",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GLTF_SceneRootNode",
+   "type": "EMPTY"
+  },
+  {
+   "name": "DomaFan (3)_0",
+   "type": "EMPTY"
+  },
+  {
+   "name": "NurbsPath_9",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_5",
+   "type": "MESH"
+  },
+  {
+   "name": "NurbsPath.003_8",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_7",
+   "type": "MESH"
+  },
+  {
+   "name": "Plane.001_7",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_9",
+   "type": "MESH"
+  },
+  {
+   "name": "Cube_4_2",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_11",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  0.018,
+  -0.646,
+  0.147
+ ],
+ "textures_resized": 0,
+ "norm_height": 1.018,
+ "norm_minz": -0.362,
+ "weight_methods": {
+  "Object_5": "auto",
+  "Object_7": "auto"
+ },
+ "rig": "shared-19 (arm_angle 30)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_armed",
+  "Basic2_armed",
+  "ProjectileBarrage"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 454344,
+ "final_tris": 6230,
+ "final_actions": [
+  "Basic1_armed",
+  "Basic2_armed",
+  "BattleIntro",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "ProjectileBarrage",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

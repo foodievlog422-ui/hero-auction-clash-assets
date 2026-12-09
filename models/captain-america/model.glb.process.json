@@ -1,0 +1,130 @@
+{
+ "slug": "captain-america",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/captain-america/model.glb",
+ "mode": "rig",
+ "warnings": [
+  "Object_4: 100.0% verts unweighted by heat -> proximity",
+  "Object_8: 100.0% verts unweighted by heat -> proximity"
+ ],
+ "steps": [
+  "imported: 17182 tris, 9 meshes, 0 armatures",
+  "after clean: 17182 tris, 9 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 0.647 minz 0.007 (s=2.7807)",
+  "arm pose sign flipped after check",
+  "rest pose normalized to arms-down",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/captain-america/model.glb (1.2 MB, 17182 tris)"
+ ],
+ "src_tris": 17182,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "CapAmerica.obj.cleaner.materialmerger.gles",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_2",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_3",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_4",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_5",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_6",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_7",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_8",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_9",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_10",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  0.353,
+  -0.081,
+  0.433
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   1024,
+   1024
+  ],
+  [
+   "Image_1",
+   512,
+   512
+  ]
+ ],
+ "textures_resized": 0,
+ "norm_height": 0.647,
+ "norm_minz": 0.007,
+ "weight_methods": {
+  "Object_2": "auto",
+  "Object_3": "auto",
+  "Object_4": "proximity",
+  "Object_5": "auto",
+  "Object_6": "auto",
+  "Object_7": "auto",
+  "Object_8": "proximity",
+  "Object_9": "auto",
+  "Object_10": "auto"
+ },
+ "rig": "shared-19 (arm_angle 90)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_armed",
+  "Basic2_armed",
+  "ProjectileBarrage"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 1164324,
+ "final_tris": 17182,
+ "final_actions": [
+  "Basic1_armed",
+  "Basic2_armed",
+  "BattleIntro",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "ProjectileBarrage",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

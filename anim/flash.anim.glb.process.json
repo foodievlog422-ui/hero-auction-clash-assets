@@ -1,0 +1,191 @@
+{
+ "slug": "flash",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/flash/model.glb",
+ "mode": "sidecar",
+ "warnings": [],
+ "steps": [
+  "imported: 16490 tris, 3 meshes, 1 armatures",
+  "after clean: 16410 tris, 2 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalize skipped (sidecar: rotations only, hosted model stays original)",
+  "sidecar: meshes removed, exporting skeleton+clips only",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/anim/flash.anim.glb (0.5 MB, 0 tris)"
+ ],
+ "src_tris": 16490,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "root",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GLTF_SceneRootNode",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Armature_66",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GLTF_created_0",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "Object_7",
+   "type": "MESH"
+  },
+  {
+   "name": "5_body_1.0_0_0.002_64",
+   "type": "EMPTY"
+  },
+  {
+   "name": "5_face_1.0_0_0_65",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_9",
+   "type": "MESH"
+  },
+  {
+   "name": "Icosphere",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {
+  "GLTF_created_0": [
+   "GLTF_created_0_rootJoint",
+   "root ground_63",
+   "Bip001_62",
+   "Bip001 Pelvis_12",
+   "Bip001 L Thigh_6",
+   "Bip001 L Calf_4",
+   "Bip001 L Foot_3",
+   "Bip001 L Toe0_2",
+   "Bip001 LThighTwist_5",
+   "Bip001 R Thigh_11",
+   "Bip001 R Calf_9",
+   "Bip001 R Foot_8",
+   "Bip001 R Toe0_7",
+   "Bip001 RThighTwist_10",
+   "Bip001 Spine_61",
+   "Bip001 Spine1_60",
+   "Bip001 Spine2_59",
+   "Bip001 L Clavicle_34",
+   "Bip001 L UpperArm_33",
+   "Bip001 L Forearm_31",
+   "Bip001 L Hand_28",
+   "Bip001 L Finger0_15",
+   "Bip001 L Finger01_14",
+   "Bip001 L Finger02_13",
+   "Bip001 L Finger1_18",
+   "Bip001 L Finger11_17",
+   "Bip001 L Finger12_16",
+   "Bip001 L Finger2_21",
+   "Bip001 L Finger21_20",
+   "Bip001 L Finger22_19",
+   "Bip001 L Finger3_24",
+   "Bip001 L Finger31_23",
+   "Bip001 L Finger32_22",
+   "Bip001 L Finger4_27",
+   "Bip001 L Finger41_26",
+   "Bip001 L Finger42_25",
+   "Bip001 L ForeTwist_30",
+   "Bip001 L ForeTwist1_29",
+   "Bip001 LUpArmTwist_32",
+   "Bip001 Neck_36",
+   "Bip001 Head_35",
+   "Bip001 R Clavicle_58",
+   "Bip001 R UpperArm_57",
+   "Bip001 R Forearm_55",
+   "Bip001 R Hand_52",
+   "Bip001 R Finger0_39",
+   "Bip001 R Finger01_38",
+   "Bip001 R Finger02_37",
+   "Bip001 R Finger1_42",
+   "Bip001 R Finger11_41",
+   "Bip001 R Finger12_40",
+   "Bip001 R Finger2_45",
+   "Bip001 R Finger21_44",
+   "Bip001 R Finger22_43",
+   "Bip001 R Finger3_48",
+   "Bip001 R Finger31_47",
+   "Bip001 R Finger32_46",
+   "Bip001 R Finger4_51",
+   "Bip001 R Finger41_50",
+   "Bip001 R Finger42_49",
+   "Bip001 R ForeTwist_54",
+   "Bip001 R ForeTwist1_53",
+   "Bip001 RUpArmTwist_56"
+  ]
+ },
+ "src_actions": [],
+ "centroid": [
+  0.0,
+  -0.003,
+  1.086
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   1024,
+   1024
+  ]
+ ],
+ "textures_resized": 0,
+ "bone_map": {
+  "Hips": "Bip001 Pelvis_12",
+  "Spine": "Bip001 Spine_61",
+  "Chest": "Bip001 Spine2_59",
+  "Neck": "Bip001 Neck_36",
+  "Head": "Bip001 Head_35",
+  "Shoulder.L": "Bip001 L Clavicle_34",
+  "UpperArm.L": "Bip001 L UpperArm_33",
+  "Forearm.L": "Bip001 L Forearm_31",
+  "Hand.L": "Bip001 L Hand_28",
+  "Thigh.L": "Bip001 L Thigh_6",
+  "Shin.L": "Bip001 L Calf_4",
+  "Foot.L": "Bip001 L Foot_3",
+  "Shoulder.R": "Bip001 R Clavicle_58",
+  "UpperArm.R": "Bip001 R UpperArm_57",
+  "Forearm.R": "Bip001 R Forearm_55",
+  "Hand.R": "Bip001 R Hand_52",
+  "Thigh.R": "Bip001 R Thigh_11",
+  "Shin.R": "Bip001 R Calf_9",
+  "Foot.R": "Bip001 R Foot_8"
+ },
+ "bone_map_count": 19,
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "ComboRush"
+ ],
+ "anim_mode": "NLA_TRACKS (retargeted v1 clips)",
+ "sidecar": true,
+ "out_size": 515936,
+ "final_tris": 0,
+ "final_actions": [
+  "Basic1_unarmed",
+  "Basic2_unarmed",
+  "BattleIntro",
+  "ComboRush",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "GLTF_created_0": 63
+ }
+}

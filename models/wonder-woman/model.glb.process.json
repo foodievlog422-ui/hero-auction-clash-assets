@@ -1,0 +1,287 @@
+{
+ "slug": "wonder-woman",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/wonder-woman/model.glb",
+ "mode": "rig",
+ "warnings": [
+  "Object_3: 100.0% verts unweighted by heat -> proximity",
+  "Object_5: 100.0% verts unweighted by heat -> proximity",
+  "Object_7: 100.0% verts unweighted by heat -> proximity",
+  "Object_12: 100.0% verts unweighted by heat -> proximity",
+  "Object_16: 100.0% verts unweighted by heat -> proximity"
+ ],
+ "steps": [
+  "imported: 2602978 tris, 36 meshes, 0 armatures",
+  "after clean: 2602978 tris, 36 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalized: height 2.155 minz -1.793 (s=0.8351)",
+  "rest pose normalized to arms-down",
+  "rigged with shared 19-bone rig",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/models/wonder-woman/model.glb (105.8 MB, 2602978 tris)"
+ ],
+ "src_tris": 2602978,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "zbrush_concat.osgb.cleaner.materialmerger.gles",
+   "type": "EMPTY"
+  },
+  {
+   "name": "/sketchfab-data/processing/urls/9293b1cfcb1f4488a3f3145ec83ae1a",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_3",
+   "type": "MESH"
+  },
+  {
+   "name": "/sketchfab-data/processing/urls/9293b1cfcb1f4488a3f3145ec83",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_5",
+   "type": "MESH"
+  },
+  {
+   "name": "/sketchfab-data/processing/urls/9293b1cfcb1f4488a3f3145ec83.001",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_7",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_8",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_9",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_10",
+   "type": "MESH"
+  },
+  {
+   "name": "/sketchfab-data/processing/urls/9293b1cfcb1f4488a3f3145ec83.002",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_12",
+   "type": "MESH"
+  },
+  {
+   "name": "/sketchfab-data/processing/urls/9293b1cfcb1f4488a3f3145ec83.003",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_14",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_15",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_16",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_17",
+   "type": "MESH"
+  },
+  {
+   "name": "/sketchfab-data/processing/urls/9293b1cfcb1f4488a3f3145ec83.004",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_19",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_20",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_21",
+   "type": "MESH"
+  },
+  {
+   "name": "/sketchfab-data/processing/urls/9293b1cfcb1f4488a3f3145ec83.005",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_23",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_24",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_25",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_26",
+   "type": "MESH"
+  },
+  {
+   "name": "/sketchfab-data/processing/urls/9293b1cfcb1f4488a3f3145ec83.006",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_28",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_29",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_30",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_31",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_32",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_33",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_34",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_35",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_36",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_37",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_38",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_39",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_40",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_41",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_42",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_43",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_44",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_45",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {},
+ "src_actions": [],
+ "centroid": [
+  -0.015,
+  -0.161,
+  -0.652
+ ],
+ "textures_resized": 0,
+ "norm_height": 2.155,
+ "norm_minz": -1.793,
+ "weight_methods": {
+  "Object_3": "proximity",
+  "Object_5": "proximity",
+  "Object_7": "proximity",
+  "Object_8": "auto",
+  "Object_9": "auto",
+  "Object_10": "auto",
+  "Object_12": "proximity",
+  "Object_14": "auto",
+  "Object_15": "auto",
+  "Object_16": "proximity",
+  "Object_17": "auto",
+  "Object_19": "auto",
+  "Object_20": "auto",
+  "Object_21": "auto",
+  "Object_23": "auto",
+  "Object_24": "auto",
+  "Object_25": "auto",
+  "Object_26": "auto",
+  "Object_28": "auto",
+  "Object_29": "auto",
+  "Object_30": "auto",
+  "Object_31": "auto",
+  "Object_32": "auto",
+  "Object_33": "auto",
+  "Object_34": "auto",
+  "Object_35": "auto",
+  "Object_36": "auto",
+  "Object_37": "auto",
+  "Object_38": "auto",
+  "Object_39": "auto",
+  "Object_40": "auto",
+  "Object_41": "auto",
+  "Object_42": "auto",
+  "Object_43": "auto",
+  "Object_44": "auto",
+  "Object_45": "auto"
+ },
+ "rig": "shared-19 (arm_angle 15)",
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_armed",
+  "Basic2_armed",
+  "ElementNova"
+ ],
+ "anim_mode": "NLA_TRACKS (v1 clips on shared rig)",
+ "out_size": 105818652,
+ "final_tris": 2602978,
+ "final_actions": [
+  "Basic1_armed",
+  "Basic2_armed",
+  "BattleIntro",
+  "ElementNova",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Armature": 19
+ }
+}

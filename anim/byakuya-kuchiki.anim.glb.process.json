@@ -1,0 +1,217 @@
+{
+ "slug": "byakuya-kuchiki",
+ "src": "/home/hatch/workspace/hero-auction-clash-godot/models-web/downloads/sketchfab/byakuya-kuchiki/model.glb",
+ "mode": "sidecar",
+ "warnings": [],
+ "steps": [
+  "imported: 4705 tris, 4 meshes, 1 armatures",
+  "after clean: 4625 tris, 3 meshes",
+  "decimation DISABLED (owner rule: models used exactly as downloaded)",
+  "normalize skipped (sidecar: rotations only, hosted model stays original)",
+  "sidecar: meshes removed, exporting skeleton+clips only",
+  "exported /home/hatch/workspace/hero-auction-clash-godot/phase5-staging/anim/byakuya-kuchiki.anim.glb (0.6 MB, 0 tris)"
+ ],
+ "src_tris": 4705,
+ "src_objects": [
+  {
+   "name": "Sketchfab_model",
+   "type": "EMPTY"
+  },
+  {
+   "name": "637262f738ed4670b3455a885e9de043.fbx",
+   "type": "EMPTY"
+  },
+  {
+   "name": "RootNode",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_3",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "cha_byakuya_general_0",
+   "type": "EMPTY"
+  },
+  {
+   "name": "cha_byakuya_P_6_W_0",
+   "type": "EMPTY"
+  },
+  {
+   "name": "cha_byakuya_P_6_W1_0",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_6",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_8",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_10",
+   "type": "MESH"
+  },
+  {
+   "name": "Object_5",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_7",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Object_9",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Icosphere",
+   "type": "MESH"
+  }
+ ],
+ "src_bones": {
+  "Object_3": [
+   "_rootJoint",
+   "cha_byakuya_general_01",
+   "Bip01_02",
+   "Bip01 Pelvis_03",
+   "Bip01 Spine_04",
+   "Bip01 L Thigh_05",
+   "Bip01 L Calf_06",
+   "Bip01 L Foot_07",
+   "Bip01 L Toe0_08",
+   "Bone_Pants_L_09",
+   "Bip01 R Thigh_010",
+   "Bip01 R Calf_011",
+   "Bip01 R Foot_012",
+   "Bip01 R Toe0_013",
+   "Bone_Pants_R_014",
+   "Bip01 Spine1_015",
+   "Bip01 Neck_016",
+   "Bip01 Head_017",
+   "Bone_Eye_018",
+   "Bone_Hair_EX01_019",
+   "Bone_Hair_EX02_020",
+   "Bone_Hair_EX03_021",
+   "Bone_Hair_F01_022",
+   "Bone_Hair_F02_023",
+   "Bone_Hair_L01_024",
+   "Bone_Hair_L02_025",
+   "Bone_Hair_L03_026",
+   "Bone_Hair_R01_027",
+   "Bone_Hair_R02_028",
+   "Bone_Hair_R03_029",
+   "Bip01 L Clavicle_030",
+   "Bip01 L UpperArm_031",
+   "Bip01 L Forearm_032",
+   "Bip01 L Hand_033",
+   "Bip01 L Finger0_034",
+   "Bip01 L Finger01_035",
+   "Bip01 L Finger1_036",
+   "Bip01 L Finger11_037",
+   "Bip01 L Finger2_038",
+   "Bip01 L Finger21_039",
+   "Bone_Cloak_L01_040",
+   "Bone_Cloak_L02_041",
+   "Bone_Cloak_L03_042",
+   "Bip01 R Clavicle_043",
+   "Bip01 R UpperArm_044",
+   "Bip01 R Forearm_045",
+   "Bip01 R Hand_046",
+   "Bip01 R Finger0_047",
+   "Bip01 R Finger01_048",
+   "Bip01 R Finger1_049",
+   "Bip01 R Finger11_050",
+   "Bip01 R Finger2_051",
+   "Bip01 R Finger21_052",
+   "Bone_Cloak_R01_053",
+   "Bone_Cloak_R02_054",
+   "Bone_Cloak_R03_00",
+   "Bone_Skirt_LB01_055",
+   "Bone_Skirt_LB02_056",
+   "Bone_Skirt_LB03_057",
+   "Bone_Skirt_LF01_058",
+   "Bone_Skirt_LF02_059",
+   "Bone_Skirt_LF03_060",
+   "Bone_Skirt_RB01_061",
+   "Bone_Skirt_RB02_062",
+   "Bone_Skirt_RB03_063",
+   "Bone_Skirt_RF01_064",
+   "Bone_Skirt_RF02_065",
+   "Bone_Skirt_RF03_066",
+   "Dummy_sheath_067",
+   "cha_byakuya_general_068",
+   "cha_byakuya_P_6_W_069",
+   "cha_byakuya_P_6_W1_070",
+   "Dummy_W_071"
+  ]
+ },
+ "src_actions": [],
+ "centroid": [
+  0.001,
+  0.001,
+  0.011
+ ],
+ "texture_sizes": [
+  [
+   "Image_0",
+   256,
+   256
+  ]
+ ],
+ "textures_resized": 0,
+ "bone_map": {
+  "Hips": "Bip01 Pelvis_03",
+  "Spine": "Bip01 Spine_04",
+  "Chest": "Bip01 Spine1_015",
+  "Neck": "Bip01 Neck_016",
+  "Head": "Bip01 Head_017",
+  "Shoulder.L": "Bip01 L Clavicle_030",
+  "UpperArm.L": "Bip01 L UpperArm_031",
+  "Forearm.L": "Bip01 L Forearm_032",
+  "Hand.L": "Bip01 L Hand_033",
+  "Thigh.L": "Bip01 L Thigh_05",
+  "Shin.L": "Bip01 L Calf_06",
+  "Foot.L": "Bip01 L Foot_07",
+  "Shoulder.R": "Bip01 R Clavicle_043",
+  "UpperArm.R": "Bip01 R UpperArm_044",
+  "Forearm.R": "Bip01 R Forearm_045",
+  "Hand.R": "Bip01 R Hand_046",
+  "Thigh.R": "Bip01 R Thigh_010",
+  "Shin.R": "Bip01 R Calf_011",
+  "Foot.R": "Bip01 R Foot_012"
+ },
+ "bone_map_count": 19,
+ "clips_baked": [
+  "Idle",
+  "Walk",
+  "Run",
+  "HitReaction",
+  "KO",
+  "Victory",
+  "BattleIntro",
+  "Basic1_armed",
+  "Basic2_armed",
+  "ProjectileBarrage"
+ ],
+ "anim_mode": "NLA_TRACKS (retargeted v1 clips)",
+ "sidecar": true,
+ "out_size": 592864,
+ "final_tris": 0,
+ "final_actions": [
+  "Basic1_armed",
+  "Basic2_armed",
+  "BattleIntro",
+  "HitReaction",
+  "Idle",
+  "KO",
+  "ProjectileBarrage",
+  "Run",
+  "Victory",
+  "Walk"
+ ],
+ "final_bones": {
+  "Object_3": 73
+ }
+}
